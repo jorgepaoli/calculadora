@@ -1,0 +1,113 @@
+.template {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #a1c4fd 0%, #c2e9fb 100%);
+  font-family: "Segoe UI", Frutiger, "Frutiger Linotype", "Dejavu Sans", "Helvetica Neue", Arial, sans-serif;
+}
+
+.main {
+  background: rgba(255, 255, 255, 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 
+    0 10px 25px rgba(0, 0, 0, 0.1),
+    inset 0 0 15px rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  width: 320px;
+}
+
+.title {
+  color: #1a5b82;
+  font-size: 26px;
+  font-weight: 600;
+  text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.8);
+  margin-bottom: 10px;
+}
+
+.input {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #99c7e4;
+  border-radius: 20px;
+  outline: none;
+  font-size: 16px;
+  background: linear-gradient(to bottom, #f0f8ff 0%, #ffffff 20%);
+  box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.15);
+  color: #333;
+  transition: all 0.2s;
+}
+
+.input::-webkit-outer-spin-button,
+.input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.input:focus {
+  border-color: #4fa3d1;
+  box-shadow: 0 0 8px rgba(79, 163, 209, 0.6), inset 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.buttonContainer {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+  justify-content: space-between;
+  margin-top: 5px;
+}
+
+.button {
+  flex: 1;
+  padding: 10px 0;
+  font-size: 22px;
+  font-weight: bold;
+  color: #ffffff;
+  background: linear-gradient(to bottom, #72c3fc 0%, #208eeb 48%, #1579d1 50%, #3da1f7 100%);
+  border: 1px solid #1360a6;
+  border-radius: 50px; 
+  cursor: pointer;
+  text-shadow: 0 -1px 1px rgba(0, 0, 0, 0.4);
+  box-shadow: 
+    inset 0 1px 2px rgba(255, 255, 255, 0.9),
+    0 4px 6px rgba(0, 0, 0, 0.2);
+  transition: all 0.1s ease;
+}
+
+.button:hover {
+  background: linear-gradient(to bottom, #86cdfc 0%, #359bf0 48%, #1c88e0 50%, #5eb4fa 100%);
+}
+
+.button:active {
+  background: linear-gradient(to bottom, #1579d1 0%, #208eeb 100%);
+  box-shadow: inset 0 3px 6px rgba(0, 0, 0, 0.4);
+  transform: translateY(2px);
+}
+
+.result {
+  margin-top: 15px;
+  width: 100%;
+  padding: 15px;
+  text-align: center;
+  background: linear-gradient(to bottom, #e8f5e9 0%, #c8e6c9 100%);
+  border: 1px solid #81c784;
+  border-radius: 12px;
+  color: #2e7d32;
+  font-size: 28px;
+  font-weight: bold;
+  box-shadow: 
+    inset 0 2px 4px rgba(255, 255, 255, 0.9), 
+    0 3px 5px rgba(0,0,0,0.1);
+  text-shadow: 1px 1px 1px rgba(255, 255, 255, 0.8);
+}
+
+.result p {
+  margin: 0;
+}
